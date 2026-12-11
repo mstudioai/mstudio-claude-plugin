@@ -21,6 +21,20 @@ You stay in control. Claude tells you what it is about to make before larger run
 it to change, redraw or reorder any shot. You can disconnect Claude at any time in M Studio, under
 Settings, then Connectors.
 
+## Which AI models do the work
+
+M Studio passes your request to other AI models, and those models write and make the film. Claude
+in your chat only sends the request and reads back the result.
+
+- **Writing.** M Studio's AI Director writes the film's plan, cast and shots. It runs on
+  Anthropic's Claude models, on servers that Mstudio AI Inc runs.
+- **Pictures, clips and sound.** Storyboard pictures, video clips, voices, music and sound effects
+  are made by AI models that Mstudio AI Inc runs itself, and by models from outside providers,
+  including OpenAI, Google and ByteDance, that M Studio calls for you.
+
+Mstudio AI Inc runs every one of these calls. The models in use can change. In the M Studio editor, a
+shot's version history names the model that made each picture and clip.
+
 ## What is in the plugin
 
 - **The M Studio connector** (`.mcp.json`): the hosted server at `https://mstudio.ai/mcp`. You sign
