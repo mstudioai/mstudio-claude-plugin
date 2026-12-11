@@ -1,0 +1,15 @@
+{
+  "name": "mstudio",
+  "description": "M Studio plugins for Claude",
+  "owner": {
+    "name": "Mstudio AI Inc",
+    "email": "hello@mstudio.ai"
+  },
+  "plugins": [
+    {
+      "name": "mstudio",
+      "source": "./",
+      "description": "Make films by chatting: write the script, keep each character's face from shot to shot, draw the storyboard, turn it into video clips, add voiceover, music and sound effects, and export the finished film, all in your M Studio account."
+    }
+  ]
+}

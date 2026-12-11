@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "mstudio",
+  "displayName": "M Studio",
+  "version": "1.0.0",
+  "description": "Make films by chatting: write the script, keep each character's face from shot to shot, draw the storyboard, turn it into video clips, add voiceover, music and sound effects, and export the finished film, all in your M Studio account.",
+  "author": {
+    "name": "Mstudio AI Inc",
+    "email": "hello@mstudio.ai",
+    "url": "https://mstudio.ai"
+  },
+  "homepage": "https://mstudio.ai/mcp-server",
+  "repository": "https://github.com/ModelsLab/mstudio-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "film",
+    "filmmaking",
+    "storyboard",
+    "screenplay",
+    "animatic",
+    "video",
+    "previs"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "privacyPolicyUrl": "https://mstudio.ai/privacy",
+  "termsOfServiceUrl": "https://mstudio.ai/terms",
+  "supportUrl": "https://mstudio.ai/support",
+  "documentationUrl": "https://mstudio.ai/mcp-server"
+}
