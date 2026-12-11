@@ -10,7 +10,7 @@
     "url": "https://mstudio.ai"
   },
   "homepage": "https://mstudio.ai/mcp-server",
-  "repository": "https://github.com/ModelsLab/mstudio-claude-plugin",
+  "repository": "https://github.com/mstudioai/mstudio-claude-plugin",
   "license": "MIT",
   "keywords": [
     "film",

@@ -33,7 +33,7 @@ Settings, then Connectors.
 In Claude Code:
 
 ```
-/plugin install mstudio --marketplace ModelsLab/mstudio-claude-plugin
+/plugin install mstudio --marketplace mstudioai/mstudio-claude-plugin
 ```
 
 Then run `/mcp`, choose `mstudio` and sign in with your M Studio account in the browser.
